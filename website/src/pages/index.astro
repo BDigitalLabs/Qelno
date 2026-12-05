@@ -1,0 +1,67 @@
+---
+import "../styles/index.css";
+import Base from "../layouts/Base.astro";
+import { Code } from "astro:components";
+
+const exampleCode = `set name = "Qelno"
+for i = 1 to 5
+    Cout(name)
+end`;
+
+const exampleOutput = `Qelno
+Qelno
+Qelno
+Qelno
+Qelno`;
+
+const buildCode = `git clone https://github.com/BDigitalLabs/Qelno.git
+cd Qelno
+dotnet run`;
+
+const scriptCode = `dotnet run -- path/to/script.txt`;
+---
+
+<Base title="Qelno">
+	<div class="hero">
+		<h1 class="hero-title">Qelno</h1>
+		<p>An interpreted programming language written in C#</p>
+	</div>
+	<div>
+		<h2>A code example!</h2>
+		<Code code={exampleCode} lang="text" theme="github-dark" />
+		<h2>Result:</h2>
+		<Code code={exampleOutput} lang="text" theme="github-dark" />
+	</div>
+	<div>
+		<h2>Some features</h2>
+		<ul>
+			<li>REPL</li>
+			<li>Basic Syntax</li>
+			<li>Batteries included</li>
+		</ul>
+	</div>
+	<section>
+		<h2>Get started</h2>
+
+		<h3>Download</h3>
+
+		<p>You don't need to install the .NET 10 SDK:</p>
+		<a href="https://github.com/BDigitalLabs/Qelno/releases/latest">
+			Download the latest release →
+		</a>
+
+		<h3>Build from source</h3>
+		<p>Qelno needs the .NET 10 SDK. Clone the repo and start the REPL:</p>
+
+		<Code code={buildCode} lang="bash" theme="github-dark" />
+
+		<p>To run a script:</p>
+		<Code code={scriptCode} lang="bash" theme="github-dark" />
+
+		<p>
+			<a href="https://github.com/BDigitalLabs/Qelno">
+				View source on GitHub →
+			</a>
+		</p>
+	</section>
+</Base>

@@ -1,0 +1,15 @@
+
+
+
+
+.hero-title {
+  font-size: clamp(3rem, 10vw, 6.25rem);
+}
+
+.hero{margin: 10px;text-align:center}
+
+div, section { padding: 0.5rem 1.5rem; }
+
+@media (max-width: 600px) {
+  div, section { padding: 0.5rem 1rem; }
+}

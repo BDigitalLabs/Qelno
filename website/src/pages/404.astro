@@ -1,0 +1,18 @@
+---
+import "../styles/404.css";
+import Base from "../layouts/Base.astro";
+import { withBase } from "../lib/url";
+---
+
+<Base title="Page not found">
+    <main class="not-found">
+        <p class="not-found-code">404</p>
+        <h1>Page not found</h1>
+        <p>We couldn't find the page you were looking for.</p>
+        <p class="not-found-links">
+            <a href={withBase("/")}>Go to the homepage →</a>
+            <span aria-hidden="true">·</span>
+            <a href={withBase("/learn/")}>Browse the Learn section</a>
+        </p>
+    </main>
+</Base>

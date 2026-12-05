@@ -1,0 +1,44 @@
+---
+import "../styles/global.css";
+import { withBase } from "../lib/url";
+const { title = "Qelno" } = Astro.props;
+---
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href={withBase("/favicon.svg")} />
+		<link rel="icon" href={withBase("/favicon.ico")} />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+        <title>{title}</title>
+    </head>
+    <body>
+        <nav>
+            <ul>
+                <li>
+                    <a href={withBase("/")}>Home</a>
+                </li>
+                <li>
+                    <a href={withBase("/learn/")}>Learn</a>
+                </li>
+                <li>
+                    <a href={withBase("/about/")}>About</a>
+                </li>
+            </ul>
+        </nav>
+        <slot />
+        <footer>
+            <p>Qelno</p>
+            <p>
+                <a href="https://github.com/BDigitalLabs/Qelno/blob/main/LICENSE.txt">Code: Apache 2.0</a>
+                ·
+                <a href="https://github.com/BDigitalLabs/Qelno/blob/main/LICENSE-DOCS.txt">Docs: CC BY 4.0</a>
+                ·
+                <a href="https://github.com/BDigitalLabs/Qelno/blob/main/TRADEMARK.txt">Logo: all rights reserved</a>
+                ·
+                <a href="https://github.com/BDigitalLabs/Qelno">GitHub</a>
+            </p>
+        </footer>
+    </body>
+</html>

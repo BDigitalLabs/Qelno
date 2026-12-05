@@ -1,0 +1,49 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+footer {
+    border-top: 1px solid #cccccc;
+    padding: 0.5rem 1.5rem;
+}
+
+pre { overflow-x: auto; }
+
+body {
+  margin:0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #000000;
+}
+
+nav ul li {
+  float: none;
+}
+
+nav ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  background-color: #111111;
+}
+
+@media (max-width: 600px) {
+  nav ul li a {
+    padding: 12px 14px;
+  }
+}

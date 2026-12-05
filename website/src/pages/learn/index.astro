@@ -1,0 +1,49 @@
+---
+import { getCollection } from "astro:content";
+import Learn from "../../layouts/Learn.astro";
+import { withBase } from "../../lib/url";
+
+const docs = (await getCollection("learn")).sort((a, b) => a.data.order - b.data.order);
+
+const groups = [
+  { title: "Getting Started", min: 0, max: 39 },
+  { title: "Language Basics", min: 40, max: 79 },
+  { title: "Working with Data", min: 80, max: 99 },
+  { title: "Reference", min: 100, max: 129 },
+  { title: "Practice", min: 130, max: Number.POSITIVE_INFINITY },
+].map((group) => ({
+  ...group,
+  docs: docs.filter((doc) => doc.data.order >= group.min && doc.data.order <= group.max),
+}));
+---
+
+<Learn title="Learn Qelno">
+  <p class="learn-intro">
+    Learn Qelno from the beginning. Start with the basics, then move on to
+    functions, data, and complete example programs.
+  </p>
+
+  <p class="learn-start">
+    <a href={withBase("/learn/introduction/")}>Start with Introduction →</a>
+  </p>
+
+  <p class="learn-status">
+    Qelno is at v0.6 and is still an experimental release.
+  </p>
+
+  {groups.map(
+    (group) =>
+      group.docs.length > 0 && (
+        <section class="learn-group">
+          <h2>{group.title}</h2>
+          <ul class="learn-cards">
+            {group.docs.map((doc) => (
+              <li>
+                <a href={withBase(`/learn/${doc.id}/`)}>{doc.data.title}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+  )}
+</Learn>

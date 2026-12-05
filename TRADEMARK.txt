@@ -1,0 +1,18 @@
+Qelno Name and Logo
+Copyright 2026 Hüseyin Berke. All rights reserved.
+
+The Qelno name, wordmark, and logo/icon (including favicon.svg, favicon.png,
+and favicon.ico) are brand assets of Hüseyin Berke. They are not licensed
+under the Apache License 2.0 or the documentation's CC BY 4.0 license.
+
+You may not use the Qelno name or logo as the name, branding, or logo of
+another project, product, or service, or in a way that suggests endorsement
+or affiliation with this project or is likely to cause confusion about the
+origin of your project.
+
+Forks are welcome under the Apache License 2.0. You may make truthful,
+descriptive references to Qelno, such as "based on Qelno" or "a fork of
+Qelno", but you must not use the Qelno name or logo as the name or branding
+of your fork without permission.
+
+For permission requests, contact the project maintainer.

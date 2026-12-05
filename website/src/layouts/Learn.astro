@@ -1,0 +1,35 @@
+---
+import { getCollection } from "astro:content";
+import Base from "./Base.astro";
+import { withBase } from "../lib/url";
+import "../styles/learn.css";
+
+const { title = "Learn" } = Astro.props;
+const docs = (await getCollection("learn")).sort((a, b) => a.data.order - b.data.order);
+const currentPath = Astro.url.pathname.replace(/\/+$/, "");
+---
+
+<Base title={title}>
+    <div class="learn">
+        <aside>
+            <ul>
+                {docs.map((doc) => {
+                    const href = withBase(`/learn/${doc.id}/`);
+                    const isCurrent = currentPath === href.replace(/\/+$/, "");
+
+                    return (
+                        <li>
+                            <a href={href} aria-current={isCurrent ? "page" : undefined}>
+                                {doc.data.title}
+                            </a>
+                        </li>
+                    );
+                })}
+            </ul>
+        </aside>
+        <article>
+            <h1>{title}</h1>
+            <slot />
+        </article>
+    </div>
+</Base>

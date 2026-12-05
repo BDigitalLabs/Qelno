@@ -69,8 +69,23 @@ Cout(square(5))
 python3 tests/run_tests.py
 ```
 
+## Website
+
+The documentation site is published at <https://bdigitallabs.github.io/Qelno/>.
+
+The website is a static [Astro](https://astro.build/) site in `website/`.
+
+```bash
+cd website
+npm install
+npm run dev      # local dev server
+npm run build    # static output in website/dist/
+```
+
 ## License
 
-Licensed under the [Apache License, Version 2.0](LICENSE.txt).
+- **Source code:** [Apache License, Version 2.0](LICENSE.txt).
+- **Documentation**, including the Learn pages in `website/src/content/learn/`: [Creative Commons Attribution 4.0 International](LICENSE-DOCS.txt).
+- **Qelno name and logo:** all rights reserved. See [TRADEMARK.txt](TRADEMARK.txt).
 
 Copyright 2026 Hüseyin Berke. See [NOTICE.txt](NOTICE.txt) for attribution notices.
