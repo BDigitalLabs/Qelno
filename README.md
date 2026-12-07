@@ -71,10 +71,6 @@ python3 tests/run_tests.py
 
 ## Website
 
-The documentation site is published at <https://bdigitallabs.github.io/Qelno/>.
-
-The website is a static [Astro](https://astro.build/) site in `website/`.
-
 ```bash
 cd website
 npm install
