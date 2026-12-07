@@ -71,6 +71,8 @@ python3 tests/run_tests.py
 
 ## Website
 
+The website source is in the `website/` directory.
+
 ```bash
 cd website
 npm install

@@ -1,6 +1,6 @@
 # Qelno Website
 
-Static website for [Qelno](https://github.com/BDigitalLabs/Qelno), built with [Astro](https://astro.build/).
+This directory contains the source for the [Qelno](https://github.com/BDigitalLabs/Qelno) documentation website, built with [Astro](https://astro.build/).
 
 ## Development
 
