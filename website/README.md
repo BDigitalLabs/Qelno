@@ -19,12 +19,6 @@ npm run build
 
 The static output is written to `dist/`.
 
-## Deployment
-
-The site is published at <https://bdigitallabs.github.io/Qelno/>.
-
-Pushing to `main` runs `.github/workflows/deploy-website.yml` and deploys to GitHub Pages. In the repository settings, set **Pages → Source** to **GitHub Actions**.
-
 ## Content
 
 Learn pages live in `src/content/learn/` as Markdown files with `title` and `order` frontmatter.
